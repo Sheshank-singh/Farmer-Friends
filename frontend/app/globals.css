@@ -6,46 +6,49 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Farming-themed color palette */
-  --background: #ffffff; /* Pure white for clean, open feel */
-  --foreground: #374151; /* Dark gray for text */
-  --card: #fefce8; /* Soft beige for card backgrounds */
-  --card-foreground: #374151; /* Dark gray for card text */
-  --popover: #ffffff; /* White for popups */
-  --popover-foreground: #374151; /* Dark gray for popup text */
-  --primary: #22c55e; /* Green for highlights and buttons */
-  --primary-foreground: #ffffff; /* White text on primary buttons */
-  --secondary: #4b5563; /* Slate gray for secondary elements */
-  --secondary-foreground: #ffffff; /* White text on secondary elements */
-  --muted: #f9fafb; /* Light gray for muted backgrounds */
-  --muted-foreground: #6b7280; /* Medium gray for muted text */
-  --accent: #22c55e; /* Green for accents */
-  --accent-foreground: #ffffff; /* White text on accent elements */
-  --destructive: #e11d48; /* Red for error messages */
-  --destructive-foreground: #ffffff; /* White text on destructive elements */
-  --border: #e5e7eb; /* Light gray for borders */
-  --input: #f3f4f6; /* Light gray for input fields */
-  --ring: rgba(217, 119, 6, 0.5); /* Semi-transparent amber for focus rings */
-  --chart-1: #22c55e; /* Green for chart elements */
-  --chart-2: #4b5563; /* Slate gray for secondary chart elements */
-  --chart-3: #fefce8; /* Soft beige for additional chart elements */
-  --chart-4: #ffffff; /* White for chart backgrounds */
-  --chart-5: #374151; /* Dark gray for chart text */
-  --radius: 0.75rem; /* More rounded corners for organic feel */
-  --sidebar: #f9fafb; /* Light gray for sidebar backgrounds */
-  --sidebar-foreground: #374151; /* Dark gray for sidebar text */
-  --sidebar-primary: #22c55e; /* Green for sidebar highlights */
-  --sidebar-primary-foreground: #ffffff; /* White text on sidebar highlights */
-  --sidebar-accent: #4b5563; /* Slate gray for sidebar accents */
-  --sidebar-accent-foreground: #ffffff; /* White text on sidebar accents */
-  --sidebar-border: #e5e7eb; /* Light gray for sidebar borders */
-  --sidebar-ring: rgba(217, 119, 6, 0.5); /* Semi-transparent amber for sidebar focus */
+  /* Premium Farming-themed color palette */
+  --background: #f8fafc; /* Crisp, clean background */
+  --foreground: #0f172a; /* Deep slate for maximum legibility */
+  --card: #ffffff;
+  --card-foreground: #0f172a;
+  --popover: #ffffff;
+  --popover-foreground: #0f172a;
+  --primary: #10b981; /* Vibrant Emerald */
+  --primary-foreground: #ffffff;
+  --secondary: #d1fae5; /* Soft Emerald */
+  --secondary-foreground: #065f46;
+  --muted: #f1f5f9;
+  --muted-foreground: #64748b;
+  --accent: #f59e0b; /* Golden Sun */
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;
+  --destructive-foreground: #ffffff;
+  --border: #e2e8f0;
+  --input: #f1f5f9;
+  --ring: rgba(16, 185, 129, 0.5);
+  
+  --chart-1: #10b981;
+  --chart-2: #f59e0b;
+  --chart-3: #3b82f6;
+  --chart-4: #8b5cf6;
+  --chart-5: #065f46;
+  
+  --radius: 1rem; /* Soft, organic rounding */
+  
+  --sidebar: #ffffff;
+  --sidebar-foreground: #0f172a;
+  --sidebar-primary: #10b981;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f1f5f9;
+  --sidebar-accent-foreground: #0f172a;
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: rgba(16, 185, 129, 0.5);
 
   /* Custom farming theme variables */
   --earth-brown: #8b4513;
-  --leaf-green: #22c55e;
-  --sky-blue: #3b82f6;
-  --sunset-orange: #f97316;
+  --leaf-green: #10b981;
+  --sky-blue: #0ea5e9;
+  --sunset-orange: #f59e0b;
 
   /* Custom fonts */
   --font-heading: 'Lora', serif;
@@ -53,25 +56,26 @@
 }
 
 .dark {
-  --background: #0f172a; /* Dark slate for night mode */
-  --foreground: #f1f5f9; /* Light gray for dark mode text */
-  --card: #1e293b; /* Dark slate for cards */
-  --card-foreground: #f1f5f9; /* Light text on dark cards */
-  --popover: #1e293b; /* Dark slate for popups */
-  --popover-foreground: #f1f5f9; /* Light text on dark popups */
-  --primary: #16a34a; /* Brighter green for dark mode */
-  --primary-foreground: #0f172a; /* Dark text on bright primary */
-  --secondary: #64748b; /* Lighter slate for dark mode */
-  --secondary-foreground: #f1f5f9; /* Light text on secondary */
-  --muted: #334155; /* Medium slate for muted backgrounds */
-  --muted-foreground: #94a3b8; /* Light slate for muted text */
-  --accent: #16a34a; /* Bright green for accents */
-  --accent-foreground: #0f172a; /* Dark text on accent */
-  --destructive: #ef4444; /* Bright red for errors */
-  --destructive-foreground: #f1f5f9; /* Light text on destructive */
-  --border: #334155; /* Medium slate for borders */
-  --input: #334155; /* Medium slate for inputs */
-  --ring: rgba(245, 158, 11, 0.5); /* Semi-transparent bright amber */
+  /* Night on the Farm */
+  --background: #022c22; /* Deep forest night */
+  --foreground: #f8fafc;
+  --card: #064e3b; /* Rich dark emerald */
+  --card-foreground: #f8fafc;
+  --popover: #064e3b;
+  --popover-foreground: #f8fafc;
+  --primary: #34d399; /* Bright Emerald */
+  --primary-foreground: #022c22;
+  --secondary: #065f46;
+  --secondary-foreground: #d1fae5;
+  --muted: #064e3b;
+  --muted-foreground: #94a3b8;
+  --accent: #fbbf24; /* Soft Moon Gold */
+  --accent-foreground: #022c22;
+  --destructive: #f87171;
+  --destructive-foreground: #0f172a;
+  --border: #065f46;
+  --input: #064e3b;
+  --ring: rgba(52, 211, 153, 0.5);
 }
 
 @theme inline {
@@ -133,75 +137,54 @@ html {
 
 /* Custom organic animations */
 @keyframes gentle-sway {
-  0%,
-  100% {
-    transform: rotate(-2deg) translateY(0px);
-  }
-  50% {
-    transform: rotate(2deg) translateY(-5px);
-  }
+  0%, 100% { transform: rotate(-2deg) translateY(0px); }
+  50% { transform: rotate(2deg) translateY(-5px); }
 }
 
 @keyframes leaf-float {
-  0%,
-  100% {
-    transform: translateY(0px) rotate(0deg);
-  }
-  33% {
-    transform: translateY(-10px) rotate(2deg);
-  }
-  66% {
-    transform: translateY(-5px) rotate(-1deg);
-  }
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  33% { transform: translateY(-10px) rotate(2deg); }
+  66% { transform: translateY(-5px) rotate(-1deg); }
 }
 
 @keyframes grow-in {
-  0% {
-    transform: scale(0.8) translateY(20px);
-    opacity: 0;
-  }
-  100% {
-    transform: scale(1) translateY(0px);
-    opacity: 1;
-  }
+  0% { transform: scale(0.8) translateY(20px); opacity: 0; }
+  100% { transform: scale(1) translateY(0px); opacity: 1; }
 }
 
 @keyframes ripple {
-  0% {
-    transform: scale(0.8);
-    opacity: 0.8;
-  }
-  100% {
-    transform: scale(1.2);
-    opacity: 0;
-  }
+  0% { transform: scale(0.8); opacity: 0.8; }
+  100% { transform: scale(1.2); opacity: 0; }
 }
 
-.animate-gentle-sway {
-  animation: gentle-sway 4s ease-in-out infinite;
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
 }
 
-.animate-leaf-float {
-  animation: leaf-float 6s ease-in-out infinite;
-}
-
-.animate-grow-in {
-  animation: grow-in 0.8s ease-out forwards;
-}
-
-.animate-ripple {
-  animation: ripple 0.6s ease-out;
-}
+.animate-gentle-sway { animation: gentle-sway 4s ease-in-out infinite; }
+.animate-leaf-float { animation: leaf-float 6s ease-in-out infinite; }
+.animate-grow-in { animation: grow-in 0.8s ease-out forwards; }
+.animate-ripple { animation: ripple 0.6s ease-out; }
+.animate-float { animation: float 6s ease-in-out infinite; }
 
 /* Organic shapes */
-.organic-blob {
-  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+.organic-blob { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+.organic-blob-2 { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; }
+.leaf-shape { border-radius: 0% 100% 0% 100%; }
+
+/* Glassmorphism utility */
+.glass-card {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
 }
 
-.organic-blob-2 {
-  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+.dark .glass-card {
+  background: rgba(6, 78, 59, 0.4); /* Dark emerald tinted glass */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3);
 }
 
-.leaf-shape {
-  border-radius: 0% 100% 0% 100%;
-}
